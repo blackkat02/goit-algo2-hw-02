@@ -56,8 +56,7 @@ def find_min_max(arr):
     return min_max_recursive(arr, 0, n - 1)
 
 
-# Приклад використання
 test_array = [3, 1, 4, 1, 5, 9, 2, 6]
 min_val, max_val = find_min_max(test_array)
 print(f"Масив: {test_array}")
-print(f"Результат (min, max): ({min_val}, {max_val})") # (1, 9)
+print(f"Результат (min, max): ({min_val}, {max_val})")
